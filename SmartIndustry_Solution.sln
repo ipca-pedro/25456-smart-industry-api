@@ -1,9 +1,11 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.13.35806.99 d17.13
+VisualStudioVersion = 17.13.35806.99
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartIndustry.API", "SmartIndustry.API\SmartIndustry.API.csproj", "{9097CEA5-7864-45AC-B010-1EF9D0E693CC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartIndustry.SoapService", "SmartIndustry.SoapService\SmartIndustry.SoapService.csproj", "{EADE096D-4F0D-4100-8235-A3AD46AC97C6}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +17,10 @@ Global
 		{9097CEA5-7864-45AC-B010-1EF9D0E693CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{9097CEA5-7864-45AC-B010-1EF9D0E693CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{9097CEA5-7864-45AC-B010-1EF9D0E693CC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EADE096D-4F0D-4100-8235-A3AD46AC97C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EADE096D-4F0D-4100-8235-A3AD46AC97C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EADE096D-4F0D-4100-8235-A3AD46AC97C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EADE096D-4F0D-4100-8235-A3AD46AC97C6}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
